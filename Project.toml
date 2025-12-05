@@ -1,0 +1,11 @@
+name = "CollateNeuralData"
+uuid = "38425a53-d13c-4c57-a0b3-cb9d3b88a754"
+authors = ["roger <roger.herikstad@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+BSON = "fbb218c0-5317-5bc6-957e-2ee96dd4b1f0"
+BehaviouralAnalysis = "4c630530-b0df-11e8-008a-358fbd1b8883"
+NeuralAnalysis = "5d34c7e2-af2b-5530-a1a1-19d0bbe28e18"
+Stimulus = "ab509448-40a1-11e9-3d07-0f59fb2cbde2"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
